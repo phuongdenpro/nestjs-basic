@@ -51,8 +51,8 @@ async function bootstrap() {
     }),
   );
   const config = new DocumentBuilder()
-    .setTitle('Ticket book')
-    .setDescription('The ticket API description')
+    .setTitle('NestJS Basic API')
+    .setDescription('The NestJS Basic API description')
     .setVersion('1.0')
     .build();
   const document = SwaggerModule.createDocument(app, config);

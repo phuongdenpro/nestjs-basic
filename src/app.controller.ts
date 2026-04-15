@@ -11,4 +11,8 @@ export class AppController {
   getHello(): string {
     return this.appService.getHello();
   }
+  @Get('hello')
+  getHelloMessage(): string {
+    return this.appService.getHelloMessage();
+  }
 }
